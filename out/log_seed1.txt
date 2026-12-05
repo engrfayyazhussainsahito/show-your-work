@@ -1,0 +1,21 @@
+epoch 1/20 loss 0.9118 val_acc 0.9818 t=33s
+epoch 2/20 loss 0.5211 val_acc 0.9890 t=62s
+epoch 3/20 loss 0.4744 val_acc 0.9905 t=93s
+epoch 4/20 loss 0.4468 val_acc 0.9912 t=122s
+epoch 5/20 loss 0.4302 val_acc 0.9930 t=153s
+epoch 6/20 loss 0.4180 val_acc 0.9917 t=183s
+epoch 7/20 loss 0.4113 val_acc 0.9923 t=215s
+epoch 8/20 loss 0.3997 val_acc 0.9930 t=246s
+epoch 9/20 loss 0.3963 val_acc 0.9940 t=275s
+epoch 10/20 loss 0.3892 val_acc 0.9944 t=305s
+epoch 11/20 loss 0.3868 val_acc 0.9943 t=335s
+epoch 12/20 loss 0.3827 val_acc 0.9931 t=364s
+epoch 13/20 loss 0.3787 val_acc 0.9945 t=394s
+epoch 14/20 loss 0.3743 val_acc 0.9949 t=424s
+epoch 15/20 loss 0.3735 val_acc 0.9948 t=454s
+epoch 16/20 loss 0.3702 val_acc 0.9943 t=485s
+epoch 17/20 loss 0.3705 val_acc 0.9946 t=517s
+epoch 18/20 loss 0.3696 val_acc 0.9946 t=551s
+epoch 19/20 loss 0.3687 val_acc 0.9943 t=584s
+epoch 20/20 loss 0.3680 val_acc 0.9947 t=614s
+best val 0.9949 test acc 0.9944
